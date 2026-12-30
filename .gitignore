@@ -8,6 +8,8 @@ venv/
 *.zip
 *.log
 *.png
+!figures/cost.png
+!figures/paths.png
 evidence/
 temp/
 .DS_Store
