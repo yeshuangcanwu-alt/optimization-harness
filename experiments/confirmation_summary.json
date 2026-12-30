@@ -1,0 +1,32 @@
+[
+  {
+    "method": "armijo_gd",
+    "runs": 4,
+    "verified_runs": 4,
+    "converged_runs": 4,
+    "median_iterations_success": 11152.5,
+    "median_function_evals": 110708.5,
+    "median_gradient_evals": 11153.5,
+    "median_final_grad_norm": 9.938540348269242e-07
+  },
+  {
+    "method": "feedback_armijo_gd",
+    "runs": 4,
+    "verified_runs": 4,
+    "converged_runs": 4,
+    "median_iterations_success": 12659.0,
+    "median_function_evals": 12673.0,
+    "median_gradient_evals": 12660.0,
+    "median_final_grad_norm": 1.9155797482825652e-07
+  },
+  {
+    "method": "fixed_gd",
+    "runs": 4,
+    "verified_runs": 4,
+    "converged_runs": 4,
+    "median_iterations_success": 22863.5,
+    "median_function_evals": 22864.5,
+    "median_gradient_evals": 22864.5,
+    "median_final_grad_norm": 9.997313078455414e-07
+  }
+]

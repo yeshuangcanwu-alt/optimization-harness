@@ -1,0 +1,13 @@
+{
+  "tolerance": 1e-06,
+  "max_iterations": 100000,
+  "development_problem_start_pairs": 8,
+  "development_runs": 24,
+  "confirmation_problem_start_pairs": 4,
+  "confirmation_runs": 12,
+  "methods": [
+    "fixed_gd",
+    "armijo_gd",
+    "feedback_armijo_gd"
+  ]
+}
